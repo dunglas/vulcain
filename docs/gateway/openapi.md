@@ -62,6 +62,8 @@ GET /books/1 HTTP/2
 Preload: "/author"
 ```
 
+If the file has top-level `servers`, the base path of the server used by the request is added to the links. The scheme and the host of the servers are ignored: with `https://example.com/api`, the request must start with `/api`, whatever the host is.
+
 ## Creating Links from Collections
 
 The Vulcain Gateway Server supports the [Extended JSON Pointer syntax](../../spec/vulcain.md#extended-json-pointer) to create links between elements of a collection and a related resource:
